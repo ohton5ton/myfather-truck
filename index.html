@@ -492,7 +492,135 @@
   }
 }
 
-    
+ body {
+    height: auto;
+    overflow-y: auto;
+}
+
+.promise-section {
+    width: 100%;
+    padding: 80px 20px;
+    background: #f8fafc;
+    text-align: center;
+}
+
+.promise-label {
+    color: #f26522;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.promise-title {
+    color: #11284b;
+    font-size: 36px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.promise-subtitle {
+    color: #64748b;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.promise-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.promise-card {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 24px;
+    padding: 40px 20px;
+    box-shadow: 0 8px 25px rgba(17,40,75,0.06);
+}
+
+.promise-icon {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.promise-card h3 {
+    color: #11284b;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.promise-number {
+    color: #f26522;
+    font-size: 40px;
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.promise-small {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.promise-description {
+    border-top: 1px solid #e2e8f0;
+    margin-top: 25px;
+    padding-top: 25px;
+    color: #11284b;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.promise-note {
+    color: #94a3b8;
+    font-size: 12px;
+    line-height: 1.8;
+    margin: 25px auto;
+    max-width: 1000px;
+}
+
+.promise-bottom {
+    color: #11284b;
+    font-size: 24px;
+    font-weight: 800;
+    margin: 35px 0 20px;
+}
+
+.promise-button {
+    background: #f26522;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 18px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 768px) {
+    .promise-section {
+        padding: 50px 20px;
+    }
+
+    .promise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .promise-title {
+        font-size: 26px;
+    }
+
+    .promise-number {
+        font-size: 34px;
+    }
+
+    .promise-bottom {
+        font-size: 20px;
+    }
+}   
   </style>
 </head>
 <body>
