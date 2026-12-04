@@ -1056,6 +1056,11 @@ body {
     function openConsultModal() {
       document.getElementById('consultModal').classList.add('active');
     }
+    window.addEventListener('DOMContentLoaded', function () {
+    if (window.location.hash === '#consult') {
+        openConsultModal();
+    }
+});
 
     function closeModals() {
       document.getElementById('condModal').classList.remove('active');
