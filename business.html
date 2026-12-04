@@ -1,0 +1,446 @@
+
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>사업안내 | 우리아빠트럭 (주)MFT</title>
+<link rel="icon" href="favicon.png">
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+    background: #ffffff;
+    color: #11284b;
+    word-break: keep-all;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 40px;
+    border-bottom: 1px solid #e2e8f0;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    text-decoration: none;
+    color: #11284b;
+}
+
+.brand-badge {
+    background: #11284b;
+    color: white;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.brand-name {
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.brand-sub {
+    font-size: 12px;
+    color: #64748b;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #11284b;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+nav a:hover,
+nav a.active {
+    color: #f26522;
+}
+
+.home-button {
+    background: #f26522;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+}
+
+nav a.home-button:hover {
+    color: white;
+    background: #d95518;
+}
+
+.business-intro {
+    text-align: center;
+    padding: 100px 25px 80px;
+}
+
+.business-label {
+    color: #f26522;
+    font-size: 15px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+}
+
+.business-intro h1 {
+    font-size: 44px;
+    line-height: 1.4;
+    font-weight: 800;
+    margin-bottom: 25px;
+}
+
+.business-intro p {
+    color: #64748b;
+    font-size: 19px;
+    line-height: 1.9;
+}
+
+.business-wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px;
+}
+
+.business-item {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+    padding: 65px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.business-item.reverse .business-photo {
+    order: -1;
+}
+
+.business-number {
+    color: #f26522;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.business-text h2 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.4;
+    margin-bottom: 22px;
+}
+
+.business-text p {
+    font-size: 18px;
+    color: #64748b;
+    line-height: 1.9;
+}
+
+.business-photo {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 22px;
+}
+
+.business-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.business-tags span {
+    background: #edf3f9;
+    color: #11284b;
+    padding: 9px 15px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.business-bottom {
+    background: #11284b;
+    color: white;
+    text-align: center;
+    padding: 75px 25px;
+    margin-top: 80px;
+}
+
+.business-bottom h2 {
+    font-size: 30px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+}
+
+.business-bottom p {
+    color: #dbe5f0;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.contact-button {
+    display: inline-block;
+    margin-top: 30px;
+    background: #f26522;
+    color: white;
+    padding: 16px 32px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 800;
+}
+
+footer {
+    padding: 30px 20px;
+    text-align: center;
+    color: #94a3b8;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        padding: 18px 20px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .home-button {
+        padding: 9px 14px;
+    }
+
+    .business-intro {
+        padding: 60px 22px 35px;
+    }
+
+    .business-intro h1 {
+        font-size: 28px;
+    }
+
+    .business-intro p {
+        font-size: 16px;
+    }
+
+    .business-wrap {
+        padding: 0 22px;
+    }
+
+    .business-item {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 40px 0;
+    }
+
+    .business-item.reverse .business-photo {
+        order: 0;
+    }
+
+    .business-text h2 {
+        font-size: 25px;
+    }
+
+    .business-text p {
+        font-size: 16px;
+    }
+
+    .business-photo {
+        height: 260px;
+    }
+
+    .business-bottom {
+        margin-top: 40px;
+        padding: 50px 22px;
+    }
+
+    .business-bottom h2 {
+        font-size: 24px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="brand">
+        <div class="brand-badge">MFT</div>
+        <div>
+            <div class="brand-name">우리아빠트럭</div>
+            <div class="brand-sub">(주)MFT 화물운송사업본부</div>
+        </div>
+    </a>
+
+    <nav>
+        <a href="about.html">회사소개</a>
+        <a href="business.html" class="active">사업안내</a>
+        <a href="#education">기사 지원</a>
+        <a href="index.html#promise">모집안내</a>
+        <a href="index.html" class="home-button">홈으로</a>
+    </nav>
+</header>
+
+<section class="business-intro">
+    <div class="business-label">OUR BUSINESS</div>
+
+    <h1>
+        체계적인 물류운송,<br>
+        안정적인 운행의 시작
+    </h1>
+
+    <p>
+        전국 물류 네트워크를 기반으로<br>
+        운송부터 배차, 기사 교육 및 운행관리까지<br>
+        전문적인 물류 서비스를 제공합니다.
+    </p>
+</section>
+
+<div class="business-wrap">
+
+    <section class="business-item">
+        <div class="business-text">
+            <div class="business-number">BUSINESS 01</div>
+            <h2>고정노선 간선운송</h2>
+
+            <p>
+                주요 물류센터를 연결하는 고정노선 운송사업입니다.
+                5톤 윙바디 차량을 중심으로 안정적인 운송 일정과
+                효율적인 노선 운영을 지원합니다.
+            </p>
+
+            <div class="business-tags">
+                <span>5톤 윙바디</span>
+                <span>고정노선</span>
+                <span>물류센터 간 운송</span>
+            </div>
+        </div>
+
+        <img class="business-photo"
+             src="company01.png.png"
+             alt="5톤 윙바디 고정노선 간선운송">
+    </section>
+
+    <section class="business-item reverse">
+        <div class="business-text">
+            <div class="business-number">BUSINESS 02</div>
+            <h2>지역별 순환운송</h2>
+
+            <p>
+                지정된 물류센터를 출발하여 지역 내 여러 거점을
+                순환하는 운송 방식입니다.
+                밀크런(Milk Run) 운송을 통해 효율적인 배송과
+                안정적인 운행 환경을 지원합니다.
+            </p>
+
+            <div class="business-tags">
+                <span>지역별 순환운송</span>
+                <span>밀크런</span>
+                <span>물류 거점 운송</span>
+            </div>
+        </div>
+
+        <img class="business-photo"
+             src="company02.png.png"
+             alt="지역별 물류센터 순환운송">
+    </section>
+
+    <section class="business-item">
+        <div class="business-text">
+            <div class="business-number">BUSINESS 03</div>
+            <h2>전문 배차 및 운행관리</h2>
+
+            <p>
+                기사님의 거주지역과 운행 조건을 고려하여
+                적합한 노선 배정을 지원합니다.
+                배차 일정부터 현장 상황, 운행 중 발생하는
+                다양한 문제까지 체계적으로 관리합니다.
+            </p>
+
+            <div class="business-tags">
+                <span>맞춤 노선 배정</span>
+                <span>전문 배차</span>
+                <span>운행관리</span>
+            </div>
+        </div>
+
+        <img class="business-photo"
+             src="company04.png.png"
+             alt="전문 배차 및 운행관리">
+    </section>
+
+    <section class="business-item reverse" id="education">
+        <div class="business-text">
+            <div class="business-number">BUSINESS 04</div>
+            <h2>신규 기사 교육 및 운전연수</h2>
+
+            <p>
+                화물운송이 처음인 기사님도 안정적으로 시작할 수
+                있도록 1:1 무료 운전연수를 지원합니다.
+                차량 조작부터 실제 운행 및 물류센터 이용 방법까지
+                현장 적응을 돕습니다.
+            </p>
+
+            <div class="business-tags">
+                <span>초보 기사 가능</span>
+                <span>1:1 무료연수</span>
+                <span>현장 적응 지원</span>
+            </div>
+        </div>
+
+        <img class="business-photo"
+             src="company03.png.png"
+             alt="신규 화물운송 기사 운전연수">
+    </section>
+
+</div>
+
+<section class="business-bottom">
+    <h2>
+        기사님의 새로운 시작,<br>
+        우리아빠트럭이 함께하겠습니다.
+    </h2>
+
+    <p>
+        안정적인 노선과 체계적인 운행관리.<br>
+        믿을 수 있는 물류 파트너가 되겠습니다.
+    </p>
+
+    <a href="tel:0313779947" class="contact-button">
+        상담문의 031-377-9947
+    </a>
+</section>
+
+<footer>
+    우리아빠트럭 | (주)MFT 화물운송사업본부<br>
+    COPYRIGHT © MFT. ALL RIGHTS RESERVED.
+</footer>
+
+</body>
+</html>
