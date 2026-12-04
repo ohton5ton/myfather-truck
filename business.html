@@ -77,10 +77,10 @@ nav a {
 
 nav a:hover,
 nav a.active {
-    color: #f26522;
+    color: #11284b;
 }
 
-.home-button {
+nav a.home-button {
     background: #f26522;
     color: white;
     padding: 12px 24px;
@@ -225,17 +225,20 @@ footer {
         padding: 18px 20px;
     }
 
-    nav {
-        gap: 16px;
-    }
+  nav {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 12px;
+}
 
     nav a {
         font-size: 13px;
     }
 
-    .home-button {
-        padding: 9px 14px;
-    }
+    nav a.home-button {
+    padding: 9px 14px;
+}
 
     .business-intro {
         padding: 60px 22px 35px;
@@ -309,15 +312,14 @@ body {
             <div class="brand-sub">(주)MFT 화물운송사업본부</div>
         </div>
     </a>
-
-   <nav>
-    <a href="index.html">홈</a>
-    <a href="about.html">회사소개</a>
-    <a href="business.html" class="active">사업안내</a>
-    <a href="support.html">기사 지원</a>
-    <a href="index.html#promise">모집안내</a>
-   <a href="index.html#consult" class="home-button">상담신청</a>
+   
+<nav>
+    <a href="index.html">회사소개</a>
+    <a href="business.html">사업안내</a>
+    <a href="support.html">기사모집</a>
+    <a href="index.html#consult" class="home-button">상담신청</a>
 </nav>
+
 </header>
 
 <section class="business-intro">
