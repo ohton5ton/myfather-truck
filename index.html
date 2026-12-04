@@ -816,7 +816,29 @@ body {
 #promise {
     scroll-margin-top: 90px;
 }
-  </style>
+  
+/* 통합 회사소개 페이지 */
+header { position: sticky; top: 0; height: auto; min-height: 80px; padding: 16px 40px; z-index: 100; border-bottom: 1px solid #e2e8f0; }
+body { padding-top: 0; }
+.brand-logo-badge, .brand-text { flex-shrink: 0; }
+.main-nav { flex-wrap: nowrap; }
+.main-nav a:hover, .main-nav a:active { color: var(--navy); }
+.company-gallery { margin-top: 45px; }
+.company-section { padding: 70px 30px 80px; }
+footer { position: static; background: #f8fafc; padding: 35px 20px; text-align: center; color: #64748b; }
+@media screen and (max-width: 768px) {
+ header { padding: 14px 12px; gap: 8px; }
+ .main-nav { margin: 6px 0 0; gap: 12px; flex-wrap: nowrap; }
+ .main-nav a { font-size: 13px; }
+ .nav-consult { padding: 9px 12px; }
+ .company-gallery { margin-top: 30px; }
+ .company-gallery-track img { height: 200px; margin-right: 16px; border-radius: 20px; }
+ .company-gallery-track img:nth-child(5n+2), .company-gallery-track img:nth-child(5n+4) { width: 220px; height: 270px; }
+ .company-section { padding: 50px 22px; }
+}
+@media screen and (max-width: 350px) { .main-nav { gap: 7px; } .main-nav a, .nav-consult { font-size: 12px; } .nav-consult { padding: 8px; } }
+
+</style>
 </head>
 <body>
 
@@ -827,65 +849,15 @@ body {
       <p>(주)MFT 화물운송사업본부</p>
     </div>
     <nav class="main-nav">
-  <a href="about.html">회사소개</a>
+  <a href="index.html">회사소개</a>
  <a href="business.html">사업안내</a>
-  <a href="support.html">기사 지원</a>
-  <a href="#promise">모집안내</a>
+  <a href="support.html">기사모집</a>
+  
   <button class="nav-consult" onclick="openConsultModal()">상담신청</button>
 </nav>
   </header>
 
-  <main>
-    <div class="hero-title">
-      <span class="word-dad">우리아빠</span><span class="word-truck">트럭</span>
-    </div>
-
-    <div class="truck-stage">
-      <div class="truck-container">
-        <svg class="truck-svg" viewBox="0 0 250 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <rect x="10" y="20" width="150" height="58" rx="3" fill="#ffffff" stroke="#11284b" stroke-width="3"/>
-         
-<line x1="10" y1="52" x2="160" y2="52" stroke="#f26522" stroke-width="6"/>
-
-<rect x="14" y="24" width="49" height="50" fill="#ffffff"/>
-
-<image href="logo.png.png" x="14" y="24" width="49" height="50" preserveAspectRatio="xMidYMid meet"/>
-
-<text x="111" y="36" font-size="10" font-weight="800" fill="#11284b" text-anchor="middle">5톤 윙바디</text>
-
-<text x="111" y="46" font-size="8" font-weight="700" fill="#11284b" text-anchor="middle">(9.7m·10.2m)</text>
-
-<text x="111" y="63" font-size="6" font-weight="700" fill="#11284b" text-anchor="middle">문의전화</text>
-
-<text x="111" y="72" font-size="9" font-weight="800" fill="#11284b" text-anchor="middle">031-377-9947</text>
-
-          
-          <path d="M162 42 H188 L202 58 V78 H162 V42 Z" fill="#11284b"/>
-          <path d="M172 46 H186 L196 58 H172 V46 Z" fill="#e0f2fe"/>
-          <rect x="198" y="68" width="5" height="5" fill="#facc15" rx="1"/>
-
-          <rect x="25" y="78" width="165" height="4" fill="#334155"/>
-          <circle cx="45" cy="82" r="9" fill="#1e293b"/>
-          <circle cx="45" cy="82" r="4" fill="#94a3b8"/>
-          <circle cx="68" cy="82" r="9" fill="#1e293b"/>
-          <circle cx="68" cy="82" r="4" fill="#94a3b8"/>
-          <circle cx="185" cy="82" r="9" fill="#1e293b"/>
-          <circle cx="185" cy="82" r="4" fill="#94a3b8"/>
-        </svg>
-      </div>
-    </div>
-
-    <div class="quick-bar">
-      <button class="quick-btn conditions" onclick="openConditionModal()">
-        <span class="sub">노선&차량 선택</span>
-        <span>맞춤노선 모집조건</span>
-      </button>
-      <button class="quick-btn consult" onclick="openConsultModal()">
-        <span class="sub">빠른 유선 상담</span>
-        <span>상담 신청 💬</span>
-      </button>
-    </div>
-  </main>
+  
   
 <section id="promise" class="promise-section">
 
@@ -947,9 +919,29 @@ body {
     </button>
 
 </section>
+<div class="company-gallery"><div class="company-gallery-track">
+<img src="company01.png.png" alt="5톤 윙바디 간선운송">
+<img src="company02.png.png" alt="물류센터 운송 차량">
+<img src="company03.png.png" alt="신규 기사 운전 연수">
+<img src="company04.png.png" alt="전문 배차 및 운행관리">
+<img src="company05.png.png" alt="지게차 상하차 현장">
+<img src="company01.png.png" alt="" aria-hidden="true">
+<img src="company02.png.png" alt="" aria-hidden="true">
+<img src="company03.png.png" alt="" aria-hidden="true">
+<img src="company04.png.png" alt="" aria-hidden="true">
+<img src="company05.png.png" alt="" aria-hidden="true">
+</div></div>
+<section class="company-section">
+<div class="company-label">ABOUT US</div>
+<h2 class="company-title">사람과 물류를 잇는<br>믿을 수 있는 든든한 파트너</h2>
+<div class="company-description">
+<strong>우리아빠트럭은 화물운송과 전문 배차,<br>체계적인 운행관리를 제공하는 물류 전문기업입니다.</strong><br><br>
+전국 물류 네트워크를 기반으로 고정노선 간선운송과 지역별 순환운송을 운영하며,<br>기사님에게 안정적인 운송 환경을 제공합니다.<br><br>
+신규 기사님의 첫 시작부터 노선 배정, 운행관리,<br>안정적인 정착까지 우리아빠트럭이 함께합니다.
+</div></section>
   <footer>
     (주)MFT | 화물자동차 운송가맹·운송주선사업본부<br>
-    본사: 경기도 안양시 만안구 엘에스로 136 SK V1 타워, 811호 | 대표상담: 1:1 맞춤 배차센터
+    본사: 경기도 안양시 만안구 엘에스로 136 SK V1 타워, 811호 | 대표상담: 1:1 맞춤 배차센터<br>대표 문의전화 : 031-377-9947
   </footer>
 
   <div class="modal-overlay" id="condModal">
