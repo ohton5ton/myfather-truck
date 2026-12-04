@@ -624,7 +624,113 @@ overflow-y: auto;
     .promise-bottom {
         font-size: 20px;
     }
-}   
+}  
+    .main-nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.main-nav a {
+  color: #11284b;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.main-nav a:hover {
+  color: #f26522;
+}
+
+.nav-consult {
+  background: #f26522;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 768px) {
+  header {
+    flex-wrap: wrap;
+    height: auto;
+  }
+
+  .main-nav {
+    width: 100%;
+    margin: 12px 0 0;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+
+  .main-nav a {
+    font-size: 13px;
+  }
+
+  .nav-consult {
+    font-size: 13px;
+    padding: 9px 15px;
+  }
+}
+    .company-section {
+  width: 100%;
+  padding: 100px 30px;
+  background: #ffffff;
+  text-align: center;
+  word-break: keep-all;
+}
+
+.company-label {
+  color: #f26522;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 4px;
+  margin-bottom: 24px;
+}
+
+.company-title {
+  color: #11284b;
+  font-size: 44px;
+  font-weight: 800;
+  line-height: 1.4;
+  margin-bottom: 35px;
+}
+
+.company-description {
+  max-width: 1100px;
+  margin: 0 auto;
+  color: #64748b;
+  font-size: 20px;
+  line-height: 1.9;
+}
+
+.company-description strong {
+  color: #11284b;
+  font-weight: 700;
+}
+
+@media screen and (max-width: 768px) {
+  .company-section {
+    padding: 60px 22px;
+  }
+
+  .company-title {
+    font-size: 28px;
+    margin-bottom: 25px;
+  }
+
+  .company-description {
+    font-size: 16px;
+    line-height: 1.8;
+  }
+}
   </style>
 </head>
 <body>
@@ -635,6 +741,13 @@ overflow-y: auto;
       <h1>우리아빠트럭</h1>
       <p>(주)MFT 화물운송사업본부</p>
     </div>
+    <nav class="main-nav">
+  <a href="#about">회사소개</a>
+  <a href="#business">사업안내</a>
+  <a href="#support">기사 지원</a>
+  <a href="#promise">모집안내</a>
+  <button class="nav-consult" onclick="openConsultModal()">상담신청</button>
+</nav>
   </header>
 
   <main>
@@ -688,7 +801,29 @@ overflow-y: auto;
       </button>
     </div>
   </main>
-<section class="promise-section">
+  <section id="about" class="company-section">
+
+  <div class="company-label">ABOUT US</div>
+
+  <h2 class="company-title">
+    사람과 물류를 잇는<br>
+    믿을 수 있는 든든한 파트너
+  </h2>
+
+  <div class="company-description">
+    <strong>우리아빠트럭은 화물운송과 전문 배차,
+    체계적인 운행관리를 제공하는 물류 전문기업입니다.</strong>
+    <br><br>
+    전국 물류 네트워크를 기반으로 고정노선 간선운송과
+    지역별 순환운송을 운영하며,<br>
+    기사님에게 안정적인 운송 환경을 제공합니다.
+    <br><br>
+    신규 기사님의 첫 시작부터 노선 배정, 운행관리,<br>
+    안정적인 정착까지 우리아빠트럭이 함께합니다.
+  </div>
+
+</section>
+<section id="promise" class="promise-section">
 
     <div class="promise-label">OUR PROMISE</div>
 
