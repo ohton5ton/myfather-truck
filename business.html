@@ -299,6 +299,12 @@ header {
 body {
     padding-top: 90px;
 }
+    nav a.active {
+    color: #11284b;
+    outline: 2px solid #f26522;
+    outline-offset: 5px;
+    border-radius: 5px;
+}
 </style>
 </head>
 
@@ -315,7 +321,7 @@ body {
    
 <nav>
     <a href="index.html">회사소개</a>
-    <a href="business.html">사업안내</a>
+    <a href="business.html" class="active" aria-current="page">사업안내</a>
     <a href="support.html">기사모집</a>
     <a href="index.html#consult" class="home-button">상담신청</a>
 </nav>
